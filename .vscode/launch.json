@@ -1,0 +1,28 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "type": "java",
+            "name": "Main",
+            "request": "launch",
+            "mainClass": "controller.Main",
+            "projectName": "file-analysis-tool"
+        },
+        {
+            "type": "java",
+            "name": "Launch File Analyzer",
+            "request": "launch",
+            "mainClass": "main.java.controller.Main",
+            "projectName": "Mini Project - Copie_78ca5762",
+            "vmArgs": "--module-path \"C:/Java/javafx-sdk-21.0.9/lib\" --add-modules javafx.controls,javafx.fxml,javafx.graphics,javafx.base,javafx.media,javafx.web,javafx.swing",
+            "console": "integratedTerminal"
+        },
+        {
+            "type": "java",
+            "name": "Current File",
+            "request": "launch",
+            "mainClass": "${file}",
+            "vmArgs": "--module-path \"C:/Java/javafx-sdk-21.0.9/lib\" --add-modules javafx.controls,javafx.fxml,javafx.graphics,javafx.base"
+        }
+    ]
+}

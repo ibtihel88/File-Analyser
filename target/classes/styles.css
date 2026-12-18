@@ -1,0 +1,358 @@
+/* Root */
+.root {
+    -fx-font-family: "Segoe UI", Arial, sans-serif;
+    -fx-background-color: black;
+}
+
+/* Header */
+.header {
+    -fx-background-color: black;
+    -fx-effect: dropshadow(three-pass-box, rgba(0,0,0,0.3), 10, 0, 0, 4);
+    -fx-min-height: 60px;
+    -fx-pref-height: 60px;
+}
+
+.header-title {
+    -fx-text-fill: white;
+    -fx-effect: dropshadow(three-pass-box, rgba(0,0,0,0.5), 5, 0, 1, 1);
+}
+
+.status-label {
+    -fx-text-fill: white;
+    -fx-font-size: 14px;
+    -fx-font-style: italic;
+}
+
+/* Sidebar */
+.sidebar {
+    -fx-background-color: black;
+    -fx-border-color: #2c3e50;
+    -fx-border-width: 0 2 0 0;
+    -fx-effect: dropshadow(three-pass-box, rgba(0,0,0,0.2), 5, 0, 2, 0);
+    -fx-min-width: 250px;
+    -fx-pref-width: 300px;
+}
+
+.section-title {
+    -fx-text-fill: white;
+    -fx-padding: 5 0 5 0;
+}
+
+/* Button */
+.sidebar-button {
+    -fx-background-color: #5f6063;
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+    -fx-font-size: 14px;
+    -fx-background-radius: 5;
+    -fx-border-radius: 5;
+    -fx-padding: 12 15 12 15;
+    -fx-cursor: hand;
+    -fx-effect: dropshadow(three-pass-box, rgba(0,0,0,0.2), 5, 0, 1, 1);
+    -fx-min-height: 40px;
+    -fx-pref-height: 40px;
+}
+
+.sidebar-button:hover {
+    -fx-background-color: #222226;
+    -fx-scale-x: 1.02;
+    -fx-scale-y: 1.02;
+}
+
+.sidebar-button-delete-btn {
+    -fx-background-color: #5f6063;
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+    -fx-font-size: 14px;
+    -fx-background-radius: 5;
+    -fx-border-radius: 5;
+    -fx-cursor: hand;
+    -fx-effect: dropshadow(three-pass-box, rgba(0,0,0,0.2), 5, 0, 1, 1);
+    -fx-min-height: 40px;
+    -fx-pref-height: 40px;
+}
+
+.sidebar-button-delete-btn:hover {
+    -fx-background-color: #222226;
+    -fx-scale-x: 1.02;
+    -fx-scale-y: 1.02;
+}
+
+.analyze-button {
+    -fx-background-color: #5f6063;
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+    -fx-font-size: 16px;
+    -fx-background-radius: 5;
+    -fx-border-radius: 5;
+    -fx-padding: 15 12 15 12;
+    -fx-cursor: hand;
+    -fx-effect: dropshadow(three-pass-box, rgba(0,0,0,0.3), 8, 0, 2, 2);
+    -fx-min-height: 50px;
+    -fx-pref-height: 50px;
+}
+
+.analyze-button:hover {
+    -fx-background-color: #222226;
+    -fx-scale-x: 1.03;
+    -fx-scale-y: 1.03;
+}
+
+.analyze-button:disabled {
+    -fx-background-color: #222226;
+    -fx-text-fill: #7f8c8d;
+    -fx-cursor: default;
+}
+
+/* File List */
+.file-list {
+    -fx-background-color: #222226;
+    -fx-border-color: transparent;
+    -fx-border-radius: 5;
+    -fx-background-radius: 5;
+    -fx-pref-height: -1; /* Auto height */
+}
+
+.file-list .list-cell {
+    -fx-background-color: #222226;
+    -fx-text-fill: #ecf0f1;
+    -fx-border-color: transparent;
+    -fx-border-width: 0 0 1 0;
+    -fx-padding: 10 15 10 15;
+}
+
+.file-list .list-cell:filled:hover {
+    -fx-background-color: #5f6063;
+}
+
+.file-list .list-cell:filled:selected {
+    -fx-background-color: #5f6063;
+}
+
+.file-list .scroll-bar:vertical {
+    -fx-background-color: #222226;
+}
+
+.file-list .scroll-bar:vertical .thumb {
+    -fx-background-color: #5f6063;
+    -fx-background-radius: 5;
+}
+
+.file-list .scroll-bar:horizontal {
+    -fx-background-color: #222226;
+}
+
+.file-list .scroll-bar:horizontal .thumb {
+    -fx-background-color: #5f6063;
+    -fx-background-radius: 5;
+}
+
+/* Content Area */
+.content-area {
+    -fx-background-color: #222226;
+    -fx-padding: 10;
+    -fx-min-width: -1;
+    -fx-pref-width: -1;
+    -fx-max-width: Infinity;
+    -fx-min-height: -1;
+    -fx-pref-height: -1;
+    -fx-max-height: Infinity;
+}
+
+.welcome-title {
+    -fx-text-fill: white;
+}
+
+.welcome-subtitle {
+    -fx-text-fill: white;
+    -fx-font-size: 14px;
+}
+
+/* Separator */
+.separator {
+    -fx-background-color: #5f6063;
+}
+
+/* Updated Table Styles */
+.table-view {
+    -fx-background-color: #222226;
+    -fx-border-color: #5f6063;
+    -fx-border-radius: 5;
+    -fx-pref-height: -1;
+    -fx-max-height: -1;
+    -fx-min-width: -1;
+    -fx-pref-width: -1;
+    -fx-max-width: Infinity;
+    -fx-fit-to-height: true;
+    -fx-fit-to-width: true;
+}
+
+.table-view .column-header {
+    -fx-background-color: #5f6063;
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+    -fx-pref-height: 35px;
+    -fx-min-width: -1;
+    -fx-pref-width: -1;
+    -fx-max-width: Infinity;
+}
+
+.table-view .column-header .label {
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+    -fx-alignment: CENTER;
+}
+
+/* Hide vertical scrollbar, show horizontal only */
+.table-view .scroll-bar:vertical {
+    -fx-opacity: 0;
+    -fx-pref-width: 0;
+    -fx-min-width: 0;
+    -fx-max-width: 0;
+}
+
+.table-view .scroll-bar:vertical .track,
+.table-view .scroll-bar:vertical .thumb,
+.table-view .scroll-bar:vertical .increment-button,
+.table-view .scroll-bar:vertical .decrement-button {
+    -fx-opacity: 0;
+    -fx-pref-width: 0;
+    -fx-min-width: 0;
+    -fx-max-width: 0;
+}
+
+.table-view .scroll-bar:horizontal {
+    -fx-background-color: #222226;
+    -fx-pref-height: 12px;
+    -fx-opacity: 1;
+}
+
+.table-view .scroll-bar:horizontal .thumb {
+    -fx-background-color: #5f6063;
+    -fx-background-radius: 5;
+    -fx-pref-height: 10px;
+}
+
+/* Make table cells responsive */
+.table-view .table-cell {
+    -fx-text-fill: white;
+    -fx-border-color: transparent;
+    -fx-padding: 8 10 8 10;
+    -fx-wrap-text: true;
+    -fx-alignment: CENTER-LEFT;
+}
+
+/* Make table rows adjust to content */
+.table-row-cell {
+    -fx-background-color: #222226;
+    -fx-min-height: 40px;
+    -fx-pref-height: 40px;
+}
+
+.table-row-cell:odd {
+    -fx-background-color: #2a2a2e;
+}
+
+.table-row-cell:selected {
+    -fx-background-color: #5f6063;
+}
+
+/* Progress Bar الأساسي (أبيض) */
+.progress-bar {
+    -fx-accent: white;
+    -fx-background-color: #222226;
+    -fx-border-color: #b7b6b6;
+    -fx-border-radius: 3;
+    -fx-pref-height: 20px;
+}
+
+.progress-bar .track {
+    -fx-background-color: #222226;
+    -fx-background-radius: 3;
+}
+
+.progress-bar .bar {
+    -fx-background-color: white;
+    -fx-background-radius: 3;
+}
+
+/* Progress Bar في الجدول (أبيض + أقصر) */
+.table-view .progress-bar {
+    -fx-accent: white;
+    -fx-background-color: #222226;
+    -fx-border-color: transparent;
+    -fx-border-radius: 2;
+    -fx-pref-width: 80px;
+    -fx-pref-height: 14px;
+    -fx-min-width: 60px;
+}
+
+.table-view .progress-bar .track {
+    -fx-background-color: #222226;
+    -fx-background-radius: 2;
+}
+
+.table-view .progress-bar .bar {
+    -fx-background-color: white;
+    -fx-background-radius: 2;
+}
+
+/* Label في الجدول */
+.table-view .progress-label {
+    -fx-text-fill: white;
+    -fx-font-size: 11px;
+    -fx-font-weight: normal;
+}
+
+/* Status Label in VBox */
+VBox > Label {
+    -fx-text-fill: white;
+    -fx-font-size: 14px;
+}
+
+/* Container for table to ensure proper sizing */
+VBox > .table-view {
+    -fx-pref-height: -1;
+    -fx-max-height: -1;
+}
+
+/* ScrollPane styling */
+.scroll-pane {
+    -fx-background-color: #222226;
+    -fx-border-color: transparent;
+}
+
+.scroll-pane .viewport {
+    -fx-background-color: #222226;
+}
+
+.scroll-pane .corner {
+    -fx-background-color: #222226;
+}
+
+/* زر الإيقاف/الاستئناف */
+.pause-resume-button {
+    -fx-background-color: #ffffff;
+    -fx-text-fill: rgb(0, 0, 0);
+    -fx-font-weight: bold;
+    -fx-font-size: 14px;
+    -fx-background-radius: 5;
+    -fx-border-radius: 5;
+    -fx-padding: 12 15 12 15;
+    -fx-cursor: hand;
+    -fx-effect: dropshadow(three-pass-box, rgba(0,0,0,0.2), 5, 0, 1, 1);
+    -fx-min-height: 40px;
+    -fx-pref-height: 40px;
+}
+
+.pause-resume-button:hover {
+    -fx-background-color: #f7f7f7;
+    -fx-scale-x: 1.02;
+    -fx-scale-y: 1.02;
+}
+
+.pause-resume-button:disabled {
+    -fx-background-color: #222226;
+    -fx-text-fill: #7f8c8d;
+    -fx-cursor: default;
+}

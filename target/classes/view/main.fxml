@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.ListView?>
+<?import javafx.scene.control.Separator?>
+<?import javafx.scene.layout.BorderPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.text.Font?>
+
+<BorderPane xmlns="http://javafx.com/javafx/25" xmlns:fx="http://javafx.com/fxml/1" fx:controller="controller.MainController">
+   
+   <top>
+      <HBox fx:id="header" alignment="CENTER_LEFT" spacing="20" styleClass="header">
+         <children>
+            <Label styleClass="header-title" text="File Analyser">
+               <font>
+                  <Font name="System Bold" size="24.0" />
+               </font>
+               <HBox.margin>
+                  <Insets left="20.0" />
+               </HBox.margin>
+            </Label>
+         </children>
+         <padding>
+            <Insets bottom="15.0" top="15.0" />
+         </padding>
+      </HBox>
+   </top>
+   
+   <left>
+      <VBox fx:id="sidebar" prefWidth="300" spacing="15" styleClass="sidebar">
+         <children>
+            <Label styleClass="section-title" text="FILE MANAGEMENT">
+               <font>
+                  <Font name="System Bold" size="14.0" />
+               </font>
+            </Label>
+            
+            <Button fx:id="addFilesBtn" maxWidth="Infinity" styleClass="sidebar-button" text="Add Files" />
+            <Button fx:id="deleteFilesBtn" maxWidth="Infinity" styleClass="sidebar-button-delete-btn" text="Delete Selected" />
+            <Button fx:id="clearAllBtn" maxWidth="Infinity" styleClass="sidebar-button-delete-btn" text="Clear All" />
+            
+            <Separator />
+            
+            <Label styleClass="section-title" text="ANALYSIS">
+               <font>
+                  <Font name="System Bold" size="14.0" />
+               </font>
+            </Label>
+            
+            <Button fx:id="analyzeBtn" maxWidth="Infinity" styleClass="analyze-button" text="Analyze Files" />
+            
+            <!-- أضف زر الإيقاف/الاستئناف هنا -->
+            <Button fx:id="pauseResumeBtn" maxWidth="Infinity" styleClass="pause-resume-button" text="Pause Analysis" visible="false" managed="false" />
+            
+            <Separator />
+            
+            <Label styleClass="section-title" text="SELECTED FILES">
+               <font>
+                  <Font name="System Bold" size="14.0" />
+               </font>
+            </Label>
+            
+            <ListView fx:id="fileListView" styleClass="file-list" VBox.vgrow="ALWAYS" />
+         </children>
+         <padding>
+            <Insets bottom="20.0" left="15.0" right="15.0" top="20.0" />
+         </padding>
+      </VBox>
+   </left>
+   
+   <center>
+      <!-- أضفت maxWidth="Infinity" لملء المساحة -->
+      <VBox fx:id="contentArea" spacing="20" styleClass="content-area" 
+            maxWidth="Infinity" maxHeight="Infinity">
+         <children>
+            <Label styleClass="welcome-title" text="Welcome to File Analysis Tool">
+               <font>
+                  <Font name="System Bold" size="20.0" />
+               </font>
+            </Label>
+            <Label styleClass="welcome-subtitle" text="Add files using the sidebar and click 'Analyze Files' to start analysis." wrapText="true" />
+         </children>
+         <padding>
+            <Insets bottom="40.0" left="40.0" right="40.0" top="40.0" />
+         </padding>
+      </VBox>
+   </center>
+</BorderPane>

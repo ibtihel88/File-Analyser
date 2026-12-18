@@ -1,0 +1,5 @@
+service\TextAnalyzerService.class
+controller\Main.class
+controller\MainController$1.class
+model\AnalysisResult.class
+controller\MainController.class
